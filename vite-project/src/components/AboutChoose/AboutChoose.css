@@ -1,0 +1,175 @@
+.about-choose-container {
+    width: 100%;
+    height: 110vh;
+    position: relative;
+    margin-top: 20rem;
+    display: flex;
+    justify-content: space-around;
+}
+
+.choose-image-area {
+    position: relative;
+    left: 2rem;
+}
+
+.about-choose-container img:nth-child(1) {
+    position: relative;
+    bottom: 5rem;
+}
+
+.about-choose-container img:nth-child(2) {
+    position: relative;
+    top: 10rem;
+    margin-left: 1rem;
+}
+
+.about-choose-container img:nth-child(3) {
+    position: relative;
+    bottom: 3rem;
+    left: 1.5rem;
+    animation: rotateLogo 5s linear infinite;
+}
+
+.choose-experience-box {
+    color: #fff;
+    width: 280px;
+    background-color: green;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 25px;
+    position: relative;
+    left: 18rem;
+    bottom: 44rem;
+    margin-left: 1rem;
+}
+
+.choose-experience-box h2 {
+    font-size: 2.5rem;
+}
+
+.choose-experience-box p {
+    font-size: 1.2rem;
+}
+
+.choose-text-area {
+    width: 50%;
+    position: relative;
+    right: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.choose-text-area h2 {
+    color: #034833;
+    font-weight: 500;
+}
+
+.choose-text-area h1 {
+    color: #034833;
+    font-size: 3rem;
+}
+
+.choose-text-area p {
+    color: rgba(0,0,0,0.5);
+    font-size: 1.3rem;
+}
+
+.choose-cards {
+    display: flex;
+    gap: 2rem;
+}
+
+.choose-card-1 {
+    display: flex;
+    align-items: start;
+    flex-wrap: wrap;
+    gap: 1rem;
+    width: 300px;
+    height: 200px;
+    padding: 20px 15px;
+    border: 1px solid rgba(0,0,0,0.3);
+    border-radius: 20px;
+}
+
+.choose-card-2 {
+    display: flex;
+    align-items: start;
+    flex-wrap: wrap;
+    gap: 1rem;
+    width: 300px;
+    height: 200px;
+    padding: 20px 15px;
+    border: 1px solid rgba(0,0,0,0.3);
+    border-radius: 20px;
+}
+
+.choose-cards img {
+    position: relative;
+    top: 0.5rem;
+    width: 70px;
+}
+
+.choose-cards h2 {
+    position: relative;
+    top: 1.4rem;
+}
+
+.choose-cards p {
+    font-size: 1.1rem;
+}
+
+.choose-cards p i {
+    color: greenyellow;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.choose-text-area button {
+    width: 180px;
+    height: 60px;
+    background-color: white;
+    color: #034833;
+    border: 1px solid greenyellow;
+    outline: none;
+    border-radius: 35px;
+    font-size: 1.1rem;
+}
+
+.choose-text-area button:hover {
+    background-color: #034833;
+    color: white;
+    border: none;
+    transition: all .5s ease;
+}
+
+.choose-contact-area {
+    width: max-content; 
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    position: relative;
+    left: 15rem;
+}
+
+.choose-contact-area p {
+    font-size: 1.1rem;
+    color: #034833;
+}
+
+.choose-contact-area p,.choose-contact-area h2 {
+    position: relative;
+    bottom: 4rem;
+}
+
+@keyframes rotateLogo {
+    from {
+        transform: rotate(0);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}

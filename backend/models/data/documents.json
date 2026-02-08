@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1742554226755,
+    "folder": "uploads/1742554226613",
+    "extractedFiles": [
+      "passport_info.pdf",
+      "profile_picture.jpg",
+      "visa_application.pdf"
+    ],
+    "missingFiles": [
+      "passport.pdf",
+      "photo.jpg"
+    ],
+    "uploadDate": "2025-03-21T10:50:26.755Z"
+  },
+  {
+    "id": 1742554476739,
+    "folder": "uploads/1742554474566",
+    "extractedFiles": [
+      "passport.pdf",
+      "picture.jpg",
+      "visa_application.pdf"
+    ],
+    "missingFiles": [
+      "photo.jpg"
+    ],
+    "uploadDate": "2025-03-21T10:54:36.739Z"
+  }
+]

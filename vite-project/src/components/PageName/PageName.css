@@ -1,0 +1,39 @@
+.page-name-container {
+    width: 100vw;
+    height: 50vh;
+}
+
+.page-name-container img {
+    object-fit: cover;
+    filter: brightness(30%);
+}
+
+.overlay {
+    background-color: #034833;
+    filter: opacity(50%);
+    width: 100%;
+    height: 78vh;
+    border: 2px solid black;
+    position: absolute;
+    top: 7.5rem;
+}
+
+.page-name-container h1 {
+    font-size: 5rem;
+    font-weight: 600;
+}
+
+.page-name-container p {
+    position: absolute;
+    top: 20rem;
+    left: 3.5rem;
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+.page-name-container h1 {
+    color: #fff;
+    position: absolute;
+    top: 12rem;
+    left: 3rem;
+}

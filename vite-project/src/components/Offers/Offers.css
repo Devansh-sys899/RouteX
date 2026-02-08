@@ -1,0 +1,282 @@
+.offers-container {
+    margin-top: 50%;
+    width: 100vw;
+    height: 150vh;
+    position: relative;
+    background-color: rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.offers-container h2 {
+    color: #034833;
+    margin-left: 2rem;
+    padding-top: 6rem;
+    font-weight: 450;
+}
+
+.offers-container h1 {
+    font-size: 55px;
+   color: #034833;
+    margin-left: 2rem;
+    margin-right: 65%;
+    font-weight: 600;
+}
+
+.offer-cards {
+    position: relative;
+    bottom: 21rem;
+    right: 4rem;
+    height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.offer-card-1 {
+    width: 400px;
+    height: 350px;
+    background-color: #fff;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    position: relative;
+    left: 40%;
+    top: 7rem;
+}
+
+.offer-card-1 img {
+    width: 100px;
+    position: relative;
+    top: 2rem;
+    left: 2rem;
+}
+
+.offer-card-1 h2 {
+    color: #034833;
+    position: absolute;
+    top: 4rem;
+    left: 1.5rem;
+    font-weight: 600;
+}
+
+.offer-card-1 p {
+    color: black;
+    font-weight: 300;
+    position: relative;
+    padding: 6rem 3.5rem;
+}
+
+.offer-card-1 a {
+    text-decoration: none;
+    color: #034833;
+    display: flex;
+    gap: 7px;
+    position: relative;
+    bottom: 5rem;
+    left: 3.5rem;
+}
+
+.offer-card-1 a i {
+    font-size: 20px;
+}
+
+.offer-card-2 {
+    width: 400px;
+    height: 350px;
+    background-color: #fff;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    position: relative;
+    left: 40%;
+    top: 7rem;
+}
+
+.offer-card-2 img {
+    width: 100px;
+    position: relative;
+    top: 2rem;
+    left: 2rem;
+}
+
+.offer-card-2 h2 {
+    color: #034833;
+    position: absolute;
+    top: 4rem;
+    left: 1.5rem;
+    font-weight: 600;
+}
+
+.offer-card-2 p {
+    color: black;
+    font-weight: 300;
+    position: relative;
+    padding: 6rem 3.5rem;
+}
+
+.offer-card-2 a {
+    text-decoration: none;
+    color: #034833;
+    display: flex;
+    gap: 7px;
+    position: relative;
+    bottom: 5rem;
+    left: 3.5rem;
+}
+
+.offer-card-2 a i {
+    font-size: 20px;
+}
+
+.offer-card-3 {
+    width: 400px;
+    height: 350px;
+    background-color: #fff;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    position: relative;
+    right: 57%;
+    top: 32rem;
+}
+
+.offer-card-3 img {
+    width: 100px;
+    position: relative;
+    top: 2rem;
+    left: 2rem;
+}
+
+.offer-card-3 h2 {
+    color: #034833;
+    position: absolute;
+    top: 4rem;
+    left: 1.5rem;
+    font-weight: 600;
+}
+
+.offer-card-3 p {
+    color: black;
+    font-weight: 300;
+    position: relative;
+    padding: 6rem 3.5rem;
+}
+
+.offer-card-3 a {
+    text-decoration: none;
+    color: #034833;
+    display: flex;
+    gap: 7px;
+    position: relative;
+    bottom: 5rem;
+    left: 3.5rem;
+}
+
+.offer-card-3 a i {
+    font-size: 20px;
+}
+
+.offer-card-4 {
+    z-index: 100;
+    width: 400px;
+    height: 350px;
+    background-color: #fff;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    position: relative;
+    left: 40%;
+    top: 8rem;
+}
+
+.offer-card-4 img {
+    width: 100px;
+    position: relative;
+    top: 2rem;
+    left: 42%;
+}
+
+.offer-card-4 h2 {
+    color: #034833;
+    position: absolute;
+    top: 4rem;
+    left: 1.5rem;
+    font-weight: 600;
+}
+
+.offer-card-4 p {
+    color: black;
+    font-weight: 300;
+    position: relative;
+    padding: 8rem 3.5rem 0;
+}
+
+.offer-card-4 a {
+    text-decoration: none;
+    color: #034833;
+    display: flex;
+    gap: 7px;
+    position: relative;
+    top: 0.5rem;
+    left: 3.5rem;
+}
+
+.offer-card-4 a i {
+    font-size: 20px;
+}
+
+
+.offer-card-5 {
+    z-index: 100;
+    width: 400px;
+    height: 350px;
+    background-color: #fff;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    position: relative;
+    left: 40%;
+    top: 8rem;
+}
+
+.offer-card-5 img {
+    width: 100px;
+    position: relative;
+    top: 2rem;
+    left: 42%;
+}
+
+.offer-card-5 h2 {
+    color: #034833;
+    position: absolute;
+    top: 4rem;
+    left: 1.5rem;
+    font-weight: 600;
+}
+
+.offer-card-5 p {
+    color: black;
+    font-weight: 300;
+    position: relative;
+    padding: 6rem 3.5rem 0;
+}
+
+.offer-card-5 a {
+    text-decoration: none;
+    color: #034833;
+    display: flex;
+    gap: 7px;
+    position: relative;
+    top: 0.5rem;
+    left: 3.5rem;
+}
+
+.offer-card-5 a i {
+    font-size: 20px;
+}
+

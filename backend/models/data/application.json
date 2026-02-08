@@ -1,0 +1,61 @@
+[
+  {
+    "id": 1742291239929,
+    "name": "Devansh",
+    "email": "devanshnahar.dev@gmail.com",
+    "visaType": "Student",
+    "document": "",
+    "status": "Pending"
+  },
+  {
+    "id": 1742291375328,
+    "name": "Devansh",
+    "email": "devanshnahar.dev@gmail.com",
+    "visaType": "Student",
+    "document": "",
+    "status": "Pending"
+  },
+  {
+    "id": 1742291903099,
+    "name": "Devansh",
+    "email": "devanshnahar.dev@gmail.com",
+    "visaType": "Student",
+    "document": "",
+    "status": "Pending"
+  },
+  {
+    "id": 1742292096755,
+    "name": "Devansh",
+    "email": "devanshnahar.dev@gmail.com",
+    "visaType": "Student",
+    "document": "",
+    "status": "Pending"
+  },
+  {
+    "id": 1742294426259,
+    "name": "Devansh Nahar",
+    "email": "dishanahar791@gmail.com",
+    "passportNumber": "A12345",
+    "visaType": "Tourist",
+    "document": "",
+    "status": "Pending"
+  },
+  {
+    "id": 1742294447929,
+    "name": "Devansh Nahar",
+    "email": "dishanahar791@gmail.com",
+    "passportNumber": "A12345",
+    "visaType": "Tourist",
+    "document": "uploads\\1742294447899-column loan.PNG",
+    "status": "Pending"
+  },
+  {
+    "id": 1742295261122,
+    "name": "Devansh Nahar",
+    "email": "dishanahar791@gmail.com",
+    "passportNumber": "A12345",
+    "visaType": "Tourist",
+    "document": "",
+    "status": "Pending"
+  }
+]

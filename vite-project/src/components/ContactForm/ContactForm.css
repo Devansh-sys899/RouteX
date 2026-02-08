@@ -1,0 +1,103 @@
+.contact-section-container {
+    width: 100vw;
+    height: 100vh;
+    margin-top: 20rem;  
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: .5rem;
+}
+
+.contact-section-container img {
+    width: 90%;
+}
+
+.contact-text-area {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    right: 3rem;
+}
+
+.contact-text-area h2 {
+    text-transform: uppercase;
+    color: #034833;
+    font-size: 1rem;
+}
+
+.contact-text-area h1 {
+    font-size: 3.3rem;
+    color: #034833;
+    font-weight: 550;
+    line-height: 1.1;
+    margin-bottom: 2rem;
+}
+
+.contact-form {
+    width: 100%;
+    padding: 2.5rem;
+    height: max-content;
+    border-radius: 30px;
+    background-color: rgba(0,0,0,0.05);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.contact-form p {
+    font-size: 1.2rem;
+    color: #034833;
+    margin-bottom: 1rem;
+}
+
+.contact-form input {
+    width: 100%;
+    height: 60px;
+    border-radius: 35px;
+    margin-right: 3rem;
+    font-size: 0.9rem;
+    padding-left: 0.7rem;
+    border: none;
+}
+
+.contact-form i {
+    color: #034833;
+    font-size: 1rem;
+    position: relative;
+    bottom: 2.5rem;
+    left: 88%;
+}
+
+.contact-address-area i {
+    position: relative;
+    left: 120%;
+}
+
+.contact-address-area input {
+    width: 127%;
+    margin-right: 15rem;
+}
+
+.contact-form textarea {
+    width: 98%;
+    margin-right: 25rem;
+    height: 150px;
+    border-radius: 30px;
+    font-size: 1.2rem;
+    padding-left: 1rem;
+    padding-top: 1rem;
+}
+
+.contact-message-area i {
+    position: relative;
+    bottom: 8rem;
+}
+
+.contact-form button {
+    width: 100%;
+    height: 50px;
+    background-color: greenyellow;
+    border-radius: 40px;
+    border: none;
+    color: white;
+    font-size: 1rem;
+}

@@ -1,0 +1,168 @@
+.about-container {
+    width: 100vw;
+    height: 130vh;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 3rem;
+}
+
+.image-area {
+    margin-top: 9rem;
+    margin-left: 5rem;
+}
+
+.image-area img:nth-child(1){
+    width: 250px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+.image-area img:nth-child(2){
+    position: relative;
+    bottom: 7rem;
+    left: 2rem;
+    width: 250px;
+    border-radius: 25px;
+}
+.image-area img:nth-child(3){
+    position: relative;
+    top: -5.5rem;
+    right: -13rem;
+    width: 330px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.experience-box {
+    position: relative;
+    top: -18rem;
+    width: 180px;
+    height: 200px;
+    right: 2.5rem;
+    background-color: #034833;
+    border-radius: 25px;
+}
+
+.experience-background {
+    position: absolute;
+    margin-top: -19rem;
+    left: 1rem;
+    width: 230px;
+    height: 230px;
+    border: 4px dotted #034833;
+}
+
+.experience-years-heading {
+    position: relative;
+    top: 2rem;
+    color: #ffff;
+    font-size: 50px;
+    text-align: center;
+}
+
+.experience-heading {
+    position: relative;
+    color: #ffff;
+    font-weight: 300;
+    font-size: 17px;
+    padding: 0.5rem 3rem;
+    text-align: center;
+    top: 2rem;
+}
+
+.text-area {
+    position: relative;
+    right: 2rem;
+    top: 13rem;
+}
+
+.text-area h2 {
+    color: #034833;
+    margin-bottom: 1rem;
+    font-weight: 350;
+    text-decoration: underline;
+}
+
+.text-area h1 {
+    margin-right: 3rem;
+    font-size: 50px;
+    font-weight: 550;
+    color: #034833;
+}
+
+.text-area p {
+    color: gray;
+    position: relative;
+    margin-right: 3rem;
+    top: 1.5rem;
+    left: 0.5rem;
+    font-weight: 300;
+}
+
+.safety-area h2 {
+    font-size: 23px;
+    font-weight: 600;
+    text-decoration: none;
+    position: relative;
+    top: 4rem;
+    left: 0.5rem;
+}
+
+.safety-area h2 i {
+    position: relative;
+    top: 0.3rem;
+    font-size: 32px;
+    color: greenyellow;
+}
+
+.safety-area p {
+    position: relative;
+    top: 4.5rem;
+    left: 1rem;
+    margin-right: 20rem;
+}
+
+.Passport-area {
+    position: relative;
+    bottom: 5.8rem;
+    left: 20rem;
+}
+
+.Passport-area h2 {
+    font-size: 23px;
+    font-weight: 600;
+    text-decoration: none;
+    position: relative;
+    top: 4rem;
+    left: 0.5rem;
+}
+
+.Passport-area h2 i {
+    position: relative;
+    top: 0.3rem;
+    font-size: 32px;
+    color: greenyellow;
+}
+
+.Passport-area p {
+    position: relative;
+    top: 4.5rem;
+    left: 1rem;
+    margin-right: 20rem;
+}
+
+.text-area button {
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffff;
+    outline: none;
+    border: none;
+    border-radius: 35px;
+    width: 150px;
+    height: 45px;
+    background-color: green;
+    position: relative;
+    top: 2rem;
+    left: 1rem;
+}

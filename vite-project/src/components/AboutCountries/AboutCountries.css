@@ -1,0 +1,89 @@
+.about-countries-container {
+    width: 100vw;
+    height: 150vh;
+    margin-top: 10rem;
+    border-top: 1px solid #999;
+    padding-top: 5rem;
+}
+
+.country-upper-area {
+    width: 100vw;
+    height: max-content;   
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.country-upper-area h2 {
+    color: #034833;
+    font-weight: 450;
+}
+
+.country-upper-area h2 i {
+    font-size: 1.1rem;
+    margin-left: 0.5rem;
+}
+
+.country-upper-area h1 {
+    color: #034833;
+    font-size: 3.3rem;
+    font-weight: 500;
+}
+
+.countries-area {
+    width: 100vw;
+    height: 80vh;
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+}
+
+.country-name-area {
+    width: 400px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 1rem;
+    gap: 2rem;
+    padding: 2rem;
+    box-shadow: 1px 1px 15px lightgrey;
+}
+
+.country-name-area h1 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: #777;
+    border-bottom: 1px solid lightgrey;
+    padding-bottom: 2rem;
+    width: 80%;
+}
+
+.country-card-area {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: 150px 150px;
+}
+
+.country-card-area img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.country-card-area h2 {
+    color: #034833;
+    font-weight: 500;
+}
+
+.australia-card {
+    border: 1px solid #888;
+    border-radius: 20px;
+    width: 400px;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    gap: 1.5rem;
+}
